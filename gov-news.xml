@@ -5,7 +5,7 @@
 <link>https://NoNOno0100.github.io/election-meter/</link>
 <description>אגרגציית RSS חינמית: כתבות על הממשלה, הכנסת והבחירות — מתעדכן יומית</description>
 <language>he</language>
-<lastBuildDate>Fri, 27 Nov 2026 23:58:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 22:26:36 +0000</lastBuildDate>
 <atom:link href="https://NoNOno0100.github.io/election-meter/gov-news.xml" rel="self" type="application/rss+xml"/>
 <managingEditor>jelyashar@gmail.com (Joseph Elyashar)</managingEditor>
 <webMaster>jelyashar@gmail.com (Joseph Elyashar)</webMaster>
@@ -16,408 +16,430 @@
 <link>https://NoNOno0100.github.io/election-meter/</link>
 </image>
 <item>
-<title>זהירות, גזענות</title>
-<link>https://www.ynet.co.il/news/article/yokra14970516</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/yokra14970516</guid>
-<pubDate>Fri, 27 Nov 2026 21:21:33 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/yokra14970516">Ynet</source>
-<description>האם ניתן להתנגד לשותפות של מפלגות ערביות בקואליציה ולא להיחשב גזען? בהחלט, למרות מה שחושבים ב&quot;ניו יורק טיימס&quot; | אבל כשהשיח הפוליטי הגזעני, המונע בעיקר מתוך אינטרסים, זולג אל תוך החיים של כולנו, זה רגע מסוכן</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>כשהשופטים כפרו בכפר</title>
-<link>https://www.ynet.co.il/news/article/yokra14970978</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/yokra14970978</guid>
-<pubDate>Fri, 27 Nov 2026 21:19:06 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/yokra14970978">Ynet</source>
-<description>כישלון התביעה במשפט נתניהו אינו של אדם אחד. נדרש כפר שלם, שבו גרים ניצן, אלשיך, מנדלבליט, בהרב מיארה, משפטנים ועיתונאים. אלא ששופטי המחוזי סירבו להיות תושבים בכפר שאחידות הדעים שולטת בו</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>לא היה כלום?</title>
-<link>https://www.ynet.co.il/news/article/yokra14972035</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/yokra14972035</guid>
-<pubDate>Fri, 27 Nov 2026 21:16:57 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/yokra14972035">Ynet</source>
-<description>השופטים, מפוחדים ומורתעים, הכשירו במו ידיהם את הסיסמה של נתניהו. אבל האמת היא שהיה המון, גם אם לא היו די ראיות להרשעה</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>הפרקליטות: מערערים או נסוגים? העיקר שתהליכי קבלת ההחלטות ישופרו</title>
-<link>https://www.ynet.co.il/news/article/b1riohbyql</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/b1riohbyql</guid>
-<pubDate>Fri, 27 Nov 2026 21:14:44 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/b1riohbyql">Ynet</source>
-<description>השופטים הציבו מראה מול התביעה, והיועמ&quot;ש לשעבר טען על הדוכן שהסתמך על הכפופים לו. דן אלדד, מנהל המחלקה הכלכלית בפרקליטות המדינה לשעבר, מציע בטור מיוחד ל-ynet לבחון מחדש את תהליכי קבלת ההחלטות ולהיפתח לביקורת. עכשיו, הוא אומר, צריך לחזור לכלל &quot;רק הגינות תביס שחיתות&quot;</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>אחרי חברון: כ&quot;ץ הורה להפוך פינוי שכונות לכלי קבוע נגד טרור</title>
-<link>https://www.walla.co.il/news/military/383963424</link>
-<guid isPermaLink="true">https://www.walla.co.il/news/military/383963424</guid>
-<pubDate>Fri, 27 Nov 2026 21:04:08 +0000</pubDate>
-<source url="https://www.walla.co.il/news/military/383963424">וואלה</source>
-<description>בעקבות המבצע בשכונות חברון, הורה שר הביטחון להפוך את פינוי התושבים לכלי קבוע בתגובה לפיגועים - מהלך שזוכה לתמיכת גורמים בשב&quot;כ. במקביל, צה&quot;ל הציג לקבינט תוכנית מענה לתרחיש קיצון של &quot;היפוך קנים&quot;.</description>
+<title>״מוכן להיות ערב״: הצעת נתניהו מסעירה את המערכת הפוליטית</title>
+<link>https://www.walla.co.il/news/politics/383963480</link>
+<guid isPermaLink="true">https://www.walla.co.il/news/politics/383963480</guid>
+<pubDate>Sat, 28 Nov 2026 22:10:00 +0000</pubDate>
+<source url="https://www.walla.co.il/news/politics/383963480">וואלה</source>
+<description>״מוכן להיות ערב״: הצעת נתניהו מסעירה את המערכת הפוליטית</description>
 <category>וואלה</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>גולן במקום בן גביר, פורר יחליף את לוין, רייטן את קרעי: חילופי השרים הצפויים - ועימותי העבר</title>
-<link>https://www.ynet.co.il/news/article/bjnk3hvj7e</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/bjnk3hvj7e</guid>
-<pubDate>Fri, 27 Nov 2026 20:37:59 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/bjnk3hvj7e">Ynet</source>
-<description>הרמטכ&quot;ל שמינה נתניהו צפוי להחליפו כראש ממשלה. שר החוץ כינה &quot;כלומניק&quot; את המיועד לתפקיד במקומו. לזימי התעמתה עם שני השרים שתחליף. אם אכן תוקם ממשלת שינוי, אלו רק חלק מהחילופים - שיסמלו את שינוי המדיניות</description>
+<title>קייב תקפה את הגשר של פוטין עם &quot;חלופה ישראלית&quot;, זלנסקי המום מטראמפ: &quot;כמו להגיד שהיטלר חבר&quot;</title>
+<link>https://www.ynet.co.il/news/article/h10s5p00yxg</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/h10s5p00yxg</guid>
+<pubDate>Sat, 28 Nov 2026 22:06:31 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/h10s5p00yxg">Ynet</source>
+<description>אוקראינה שיגרה עוד מתקפת ענק על רוסיה, עם יותר מ-1,200 כטב&quot;מים, וב&quot;וול סטריט ג&#x27;ורנל&quot; חשפו: המתקפה על גשר קרים האסטרטגי נעשתה גם בעזרת שירות לווייני של חברה ישראלית, כחלופה לשיבושים האמריקניים בשימוש ב&quot;סטאלינק&quot; של SpaceX. זלנסקי בביקורת חריפה על טראמפ, שאמר שפוטין &quot;חבר&quot; שלו - והשו</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>גבארין: ״ההסתה של נתניהו מחלחלת מהכנסת לרחובות״</title>
-<link>https://www.walla.co.il/news/israel/383963427</link>
-<guid isPermaLink="true">https://www.walla.co.il/news/israel/383963427</guid>
-<pubDate>Fri, 27 Nov 2026 20:34:36 +0000</pubDate>
-<source url="https://www.walla.co.il/news/israel/383963427">וואלה</source>
-<description>לפי פרסום ב&quot;הארץ&quot;, החשוד בדריסה הודה בחקירתו כי ביקש לפגוע בערבים על רקע 7 באוקטובר, אך בשב&quot;כ סירבו לקחת את החקירה לידיהם. בעקבות הפרסום קרא ג&#x27;בארין להדחת ראש הממשלה</description>
+<title>ההצעה של נתניהו: אין זוג לטנגו</title>
+<link>https://www.ynet.co.il/news/article/yokra14973186</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/yokra14973186</guid>
+<pubDate>Sat, 28 Nov 2026 22:04:00 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/yokra14973186">Ynet</source>
+<description>איזנקוט איננו גנץ. ההודעה שפרסם אמש מלמדת שמעייניו באחדות במחנה השינוי, במפלגה ובבוחרים שלו, לא באחדות עם הליכוד. המטרה שעומדת לנגד עיניו כעת היא להביא את הגוש כולו, כל ה-67, להצבעה - רצוי השבוע. הוא משימתי: בדרכו השקטה, המופנמת, הוא עקשן גדול</description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>לעצור את חוק הנאשם</title>
+<link>https://www.ynet.co.il/news/article/yokra14972556</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/yokra14972556</guid>
+<pubDate>Sat, 28 Nov 2026 22:02:00 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/yokra14972556">Ynet</source>
+<description>&quot;תפירת תיקים&quot; קלה מאוד לביצוע בישראל, בעוד במדינות המערב קבועים מנגנונים מוסדיים למניעתה. ומשכך, שיטת המשפט הישראלית מפקידה בידי היועץ המשפטי לממשלה יכולת אפקטיבית להחליף את השלטון הנבחר ברצונו, ללא שום גורם מרסן</description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>הליכוד: נתניהו ואיזנקוט סיכמו להפגש מחר בבוקר</title>
+<link>https://www.walla.co.il/news/politics/383963473</link>
+<guid isPermaLink="true">https://www.walla.co.il/news/politics/383963473</guid>
+<pubDate>Sat, 28 Nov 2026 22:00:00 +0000</pubDate>
+<source url="https://www.walla.co.il/news/politics/383963473">וואלה</source>
+<description>רה&quot;מ ויו&quot;ר ישר קבעו להיפגש ב-10:00 בדן אכדיה. לפי ההצעה, נתניהו מוכן לשמש כרה&quot;מ חלופי לאיזנקוט בקדנציה הראשונה, ובתום שנתיים יכהן כרה&quot;מ</description>
 <category>וואלה</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>המגישה באזרבייג&#x27;ן נגד טורקיה: &quot;אתם מאכילים את ילדיכם בכסף מישראל&quot;</title>
-<link>https://www.maariv.co.il/news/world/article-1392935</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/world/article-1392935</guid>
-<pubDate>Fri, 27 Nov 2026 20:33:00 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/world/article-1392935">מעריב</source>
-<description>בשידור חי האשימה מגישה באזרבייג&#x27;ן את התקשורת והאופוזיציה בטורקיה בצביעות ביחסן לישראל. היא הזכירה את הסיוע הישראלי ברעידת האדמה ואת הקשרים הכלכליים בין המדינות</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>ההתחייבות של מנסור עבאס לגוש השינוי - והמחיר שהוא מבקש בתמורה</title>
-<link>https://www.maariv.co.il/news/politics/article-1392928</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1392928</guid>
-<pubDate>Fri, 27 Nov 2026 19:17:33 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/politics/article-1392928">מעריב</source>
-<description>לפי דיווח ב&quot;אולפן שישי&quot;, יו&quot;ר רע&quot;ם צפוי לדרוש שני תפקידי שרים בממשלה המתגבשת בראשות איזנקוט. במקביל, עבאס הביע נכונות לשיתוף פעולה גם בסוגיות ביטחוניות רגישות</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>עוקץ הרכבים הגדול: &quot;הגיעו אליי אנשים בעשר בלילה&quot; | כך תיזהרו</title>
-<link>https://www.ynet.co.il/news/article/rk9fune17l</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/rk9fune17l</guid>
-<pubDate>Fri, 27 Nov 2026 17:40:39 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/rk9fune17l">Ynet</source>
-<description>3 נאשמים מאזור עפולה יצרו קשר עם 26 ישראלים שרצו למכור את רכבם, הגיעו אליהם במהירות וסגרו עסקה במקום ומבלי להתמקח כמעט - עם צ&#x27;קים מזויפים והעברות פיקטיביות. &quot;הייתי צריך את הכסף דחוף, בדיוק נולדה לי ילדה&quot;, סיפר מקסים שנפל קורבן לתרמית. ויקטוריה איבדה את בעלה - ואז את הרכב: &quot;הם לקח</description>
+<title>המחאה המערבית נגד אבו מאזן: &quot;שולל מהציבור הפלסטיני את זכותו להצביע&quot;</title>
+<link>https://www.ynet.co.il/news/article/ry7t45ujmx</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/ry7t45ujmx</guid>
+<pubDate>Sat, 28 Nov 2026 21:35:09 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/ry7t45ujmx">Ynet</source>
+<description>שמונה שרי חוץ, מרביתם מאירופה, פרסמו הצהרה נגד דחיית הבחירות לפרלמנט הפלסטיני, שאמורות היו להתקיים היום: &quot;קיומן חיוני להענקת לגיטימציה מחודשת להנהגה&quot;. הם קראו ליו&quot;ר הרשות לקיים בחירות גם לנשיאות ברבעון הראשון של 2027: &quot;חלק בלתי-נפרד משימור פתרון שתי המדינות&quot;</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>הנשיא טראמפ: &quot;דיברתי עם נתניהו. אם נעשה משהו, בוודאות נתקוף את הר המכוש&quot;</title>
-<link>https://www.globes.co.il/news/article.aspx?did=1001565315#utm_source=RSS</link>
-<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565315#utm_source=RSS</guid>
-<pubDate>Fri, 27 Nov 2026 17:23:00 +0000</pubDate>
-<source url="https://www.globes.co.il/news/article.aspx?did=1001565315#utm_source=RSS">גלובס</source>
-<description>טראמפ אמר שהוא שוחח עם נתניהו בימים האחרונים, והוסיף כי &quot;יהיה נחמד לעשות עסקה&quot; • בשיחת טלפון עם חיילים אמריקאיים, הצהיר: &quot;הניצחון באיראן נמצא בהישג ידינו&quot; • ירדן ביבס קרא לקיבוץ ניר עוז לעצור ולבחון מחדש את ההחלטה להרוס את בית משפחתו. &quot;בין הקירות האלה הייתה אהבה גדולה&quot; • במהלך הל</description>
+<title>הכדור עדיין אצל איזנקוט: ההודעה שטרפה את הקלפים - וההישג של נתניהו</title>
+<link>https://www.ynet.co.il/news/article/bjp1g300kme</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/bjp1g300kme</guid>
+<pubDate>Sat, 28 Nov 2026 21:11:24 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/bjp1g300kme">Ynet</source>
+<description>הודעת רה&quot;מ, שמוכן לוותר על הבכורה ברוטציה ליו&quot;ר ישר, מסעירה את המערכת הפוליטית בפתח שבוע גורלי במיוחד. היא גם חשפה מחלוקות מהותיות בתוך שתי מפלגות - ביחד ויהדות התורה. ועדיין, למרות ההישג של נתניהו, המהלכים הבאים של איזנקוט הם אלו שיכריעו בין הקמת ממשלת אחדות לבין ממשלת שינוי</description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>בן גביר התנגד - המפכ&quot;ל החליט אחרת: דני לוי ימריא להונג קונג</title>
+<link>https://www.maariv.co.il/news/law/article-1393186</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/law/article-1393186</guid>
+<pubDate>Sat, 28 Nov 2026 20:32:32 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/law/article-1393186">מעריב</source>
+<description>מפכ&quot;ל המשטרה דני לוי ימריא הערב להונג קונג להשתתף בכנס האינטרפול העולמי, חרף התנגדות השר לביטחון לאומי איתמר בן גביר. במהלך הביקור צפוי לוי להיפגש עם בכירי אכיפת חוק ממדינות שונות</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>האירוע החמור בכפר ג&#x27;אלוד: שב&quot;כ העביר התראה, בצה&quot;ל נרדמו בשמירה</title>
+<link>https://www.maariv.co.il/news/military/article-1393181</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/military/article-1393181</guid>
+<pubDate>Sat, 28 Nov 2026 20:06:33 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/military/article-1393181">מעריב</source>
+<description>גורם ביטחוני מאשר כי השב&quot;כ העביר לצה&quot;ל התרעה ממוקדת שעות לפני שפעילי ימין קיצוני הרסו בית בכפר ג&#x27;אלוד. במערכת הביטחון מותחים ביקורת על התנהלות הכוחות וחושפים את היקף פעילות הטרור היהודי באיו&quot;ש</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>&quot;אני לא אבגוד&quot;: ההבטחה החריגה של מנסור עבאס לציבור היהודי</title>
+<link>https://www.maariv.co.il/news/politics/article-1393178</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1393178</guid>
+<pubDate>Sat, 28 Nov 2026 19:50:53 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/politics/article-1393178">מעריב</source>
+<description>יו&quot;ר רע&quot;ם הגדיר את חמאס כארגון טרור, הודה כי הוא חושש לחייו בעקבות ההצהרה וחזר על טענותיו נגד נתניהו בנוגע לסינוואר. על ממשלת איזנקוט הבהיר כי הוא מוכן לפשרות, אך לא התחייב לכל התנאים</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>נתניהו ואיזנקוט שוחחו: סיכמו שייפגשו מחר בבוקר</title>
+<link>https://www.globes.co.il/news/article.aspx?did=1001565327#utm_source=RSS</link>
+<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565327#utm_source=RSS</guid>
+<pubDate>Sat, 28 Nov 2026 19:45:00 +0000</pubDate>
+<source url="https://www.globes.co.il/news/article.aspx?did=1001565327#utm_source=RSS">גלובס</source>
+<description>נתניהו בהצעה לממשלת אחדות: מסכים שאיזנקוט יכהן ראשון כראש ממשלה • איזנקוט: &quot;נכון לבחון ביממה הקרובה את מידת הרצינות של הליכוד&quot; • מאחורי ההחלטה: האולטימטום שהציב בנט לנתניהו</description>
 <category>גלובס</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>המנהיגים מברוקלין שרוצים לראות את מנסור עבאס בקואליציה | נדב תמיר</title>
-<link>https://www.maariv.co.il/news/opinions/article-1392905</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/opinions/article-1392905</guid>
-<pubDate>Fri, 27 Nov 2026 16:39:03 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/opinions/article-1392905">מעריב</source>
-<description>אם הממשלה הזו תחל את דרכה בהדרת המיעוט הערבי, יהיה לה קשה הרבה יותר למצוא נתיבים לליבם של רבים מאוד מהמחוקקים האמריקאים</description>
-<category>מעריב</category>
+<title>המפכ&quot;ל טס ללא אישור בן גביר, ששלח מכתב לאינטרפול: &quot;לא מייצג את ישראל&quot;</title>
+<link>https://www.ynet.co.il/news/article/hyc6ns00kxl</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/hyc6ns00kxl</guid>
+<pubDate>Sat, 28 Nov 2026 19:40:04 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/hyc6ns00kxl">Ynet</source>
+<description>השר לביטחון לאומי התנגד לנסיעת המפכ&quot;ל לכנס הבינלאומי בהונג קונג, ושלח מכתב חריג למארגניו: &quot;אל תאשרו את השתתפותו&quot;. בניגוד לדעתו של בן גביר, דני לוי מתכנן להגיע לשם יחד עם קצינים נוספים</description>
+<category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>בלי הערבים אף פעם לא הייתה ממשלה | דן פרי</title>
-<link>https://www.maariv.co.il/news/opinions/article-1392903</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/opinions/article-1392903</guid>
-<pubDate>Fri, 27 Nov 2026 16:36:05 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/opinions/article-1392903">מעריב</source>
-<description>נתניהו ידע את החשבון. גוש השינוי נפל למלכודת. צאו מההלם</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>השופט המליץ - בן גביר קיבל: הפחית את סכום התביעה נגד אולמרט בחצי</title>
-<link>https://www.maariv.co.il/news/law/article-1392902</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/law/article-1392902</guid>
-<pubDate>Fri, 27 Nov 2026 16:34:35 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/law/article-1392902">מעריב</source>
-<description>השר בן גביר קיבל את המלצת השופט והוריד את סכום הפיצוי מ-750 אלף ל-300 אלף שקל. השופט הורה גם למחוק את המילים &quot;אסיר משוחרר&quot; ומספר האסיר של ראש הממשלה לשעבר, אותם ציין בן גביר בכתב התביעה שהגיש</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>ממדאני הודיע שיפרק את יחידת ״התגובה האסטרטגית״ - והיא הוזעקה</title>
-<link>https://www.walla.co.il/news/world/383963414</link>
-<guid isPermaLink="true">https://www.walla.co.il/news/world/383963414</guid>
-<pubDate>Fri, 27 Nov 2026 15:19:24 +0000</pubDate>
-<source url="https://www.walla.co.il/news/world/383963414">וואלה</source>
-<description>כ־400 מפגינים התאספו מחוץ למעדנייה כשרה שאירחה אירוע נדל״ן ישראלי. ראש העיר ממדאני הורה להפעיל את היחידה המיוחדת שאת פירוקה הציג כמימוש הבטחת בחירות. הפירוק עצמו מתוכנן רק לאמצע פברואר</description>
+<title>למרות שבן גביר אסר: המפכ&quot;ל טס להונג קונג - כך השר הגיב</title>
+<link>https://www.walla.co.il/news/israel/383963494</link>
+<guid isPermaLink="true">https://www.walla.co.il/news/israel/383963494</guid>
+<pubDate>Sat, 28 Nov 2026 19:35:26 +0000</pubDate>
+<source url="https://www.walla.co.il/news/israel/383963494">וואלה</source>
+<description>העימות בין השר למפכ&quot;ל מחריף: בן גביר פנה לפני יומיים להנהלת האינטרפול והודיע כי לוי אינו מייצג את ישראל בכנס. הערב הודיעה המשטרה כי המפכ&quot;ל ייצא כמתוכנן. מקורבי השר לוואלה: &quot;זו הפקרות מוחלטת&quot;</description>
 <category>וואלה</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>רשת KFC בישראל תימכר ב-2.7 מיליון שקל</title>
-<link>https://www.globes.co.il/news/article.aspx?did=1001565323#utm_source=RSS</link>
-<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565323#utm_source=RSS</guid>
-<pubDate>Fri, 27 Nov 2026 15:18:00 +0000</pubDate>
-<source url="https://www.globes.co.il/news/article.aspx?did=1001565323#utm_source=RSS">גלובס</source>
-<description>לאחר שנקלעה לחובות, רשת המזון המהיר קנטאקי פרייד צ&#x27;יקן בישראל צפויה להימכר בסכום של 2.7 מיליון שקל ל&quot;א.א.א. שיווק מזון בע&quot;מ&quot; • בתחילת החודש אישר בית המשפט לנאמני החברה לפרסם הזמנה להגשת הצעות לרכישת החברה המפעילה או את הפעילות שלה</description>
+<title>נתניהו מציע לאיזנקוט את ראשות הממשלה. בתמורה הוא רוצה את הגוש שלו</title>
+<link>https://www.ynet.co.il/news/article/hkal6qoyme</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/hkal6qoyme</guid>
+<pubDate>Sat, 28 Nov 2026 19:07:03 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/hkal6qoyme">Ynet</source>
+<description>הוויתור הנדיב לכאורה של נתניהו על הרוטציה כופה על איזנקוט לבדוק אחדות, גם אם הוא חושב שזה בזבוז זמן. אבל המכשול האמיתי נשאר בדיוק איפה שהיה: ההסכם הקואליציוני עם יהדות התורה</description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>מנסור עבאס הגדיר את חמאס ארגון טרור: &quot;אין לי ספק שחיי בסכנה&quot;</title>
+<link>https://www.walla.co.il/news/politics/383963489</link>
+<guid isPermaLink="true">https://www.walla.co.il/news/politics/383963489</guid>
+<pubDate>Sat, 28 Nov 2026 19:00:00 +0000</pubDate>
+<source url="https://www.walla.co.il/news/politics/383963489">וואלה</source>
+<description>יו&quot;ר רע&quot;ם אמר בריאיון לדנה ויס בחדשות 12 כי מפלגתו חתומה על הצעת חוק המגדירה את חמאס ארגון טרור. כשנשאל מדוע נדרשו לו זמן רב והכרזה מפורשת, השיב: &quot;אין לי תשובה&quot;</description>
+<category>וואלה</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>כשהקונספציה מתאהבת בעצמה: ממערכת הביטחון ועד לפרקליטות | יוסי אמרוסי</title>
+<link>https://www.maariv.co.il/news/opinions/article-1393165</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/opinions/article-1393165</guid>
+<pubDate>Sat, 28 Nov 2026 18:51:44 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/opinions/article-1393165">מעריב</source>
+<description>הקונספציה לא נעצרה ב־7 באוקטובר: גם במשטרה ובפרקליטות, כך נראה, התאהבו בתפיסה אחת והפסיקו להטיל בה ספק. ההתפתחויות במשפט נתניהו מחייבות חשבון נפש על הכשל האפשרי והמחיר הציבורי הכבד</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>דני דנון במתקפה חריפה על האו&quot;ם: דורש להסיר תערוכה על עזה</title>
+<link>https://www.maariv.co.il/news/politics/article-1393154</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1393154</guid>
+<pubDate>Sat, 28 Nov 2026 18:21:57 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/politics/article-1393154">מעריב</source>
+<description>שגריר ישראל לאו&quot;ם דני דנון דורש להסיר תערוכה על ההרס בעזה, שלטענתו מתעלמת מחמאס ומטבח 7 באוקטובר ומציגה נתוני נפגעים מטעים • דנון דורש גם לחשוף מי אישר ומימן את התערוכה</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>נתניהו ואיזנקוט בדרך לפגישה מכרעת: התנאי שלא נחשף</title>
+<link>https://www.maariv.co.il/news/politics/article-1393146</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1393146</guid>
+<pubDate>Sat, 28 Nov 2026 18:08:51 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/politics/article-1393146">מעריב</source>
+<description>בעקבות הודעת נתניהו על נכונותו לכהן שני ברוטציה, איזנקוט חושף כי הצעה מפורטת הועברה לליכוד בציר חשאי אך טרם נענתה. הליכוד הודיעו - נתניהו ואיזנקוט יפגשו מחר ב-10 - בנט לא ינכח</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>איזנקוט ייפגש עם נתניהו מחר בבוקר: &quot;נבחן את מידת הרצינות שלך&quot;</title>
+<link>https://www.ynet.co.il/news/article/sk11eh9d1ml</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/sk11eh9d1ml</guid>
+<pubDate>Sat, 28 Nov 2026 17:54:02 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/sk11eh9d1ml">Ynet</source>
+<description>בתגובה להצהרת נתניהו, יו&quot;ר ישר קרא לו להיפגש במלון בהרצליה בהקדם. בליכוד טענו תחילה שהוא סינן שיחות מרה&quot;מ - אך בהמשך הודיעו: הם ייפגשו ב-10:00. רה&quot;מ הודיע שהוא מוכן להיות שני ברוטציה, אך דרש לוותר על הכיסא אחרי &quot;אירוע ביטחוני&quot; מול איראן. איזנקוט חשף שהעביר הצעה ב&quot;ציר חשאי&quot;, עליה </description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>פיצול ביהדות התורה: עקיצות לנתניהו מול &quot;אחדות - האפשרות המועדפת&quot;</title>
+<link>https://www.ynet.co.il/news/article/hk11c6kd17x</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/hk11c6kd17x</guid>
+<pubDate>Sat, 28 Nov 2026 17:35:11 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/hk11c6kd17x">Ynet</source>
+<description>שני חברי הכנסת שנחשבים מקורבים יותר לגוש נתניהו עודכנו מראש על הודעתו, פרוש בירך: &quot;מחזק את ראש הממשלה, אין ספק שזו האפשרות המועדפת&quot;. מנגד, בכיר במפלגה עקץ אותו: &quot;הוא מטיף לנו מוסר לא ללכת עם איזנקוט - ומוותר לו ברוטציה&quot;. היו&quot;ר יעקב אשר: &quot;מה שחשוב הוא הסדרת מעמד לומדי התורה&quot;</description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>הביקורת על ההצעה של נתניהו מגיעה מכיוון לא צפוי: &quot;העיקר השמאלנים&quot;</title>
+<link>https://www.maariv.co.il/news/politics/article-1393126</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1393126</guid>
+<pubDate>Sat, 28 Nov 2026 17:07:09 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/politics/article-1393126">מעריב</source>
+<description>נתניהו הודיע כי יסכים לכהן שני ברוטציה, ובגוש השינוי לוחצים על איזנקוט להכריז &quot;עלה בידי&quot;. בנט בירך אך הזהיר ממריחת זמן, באופוזיציה תקפו ובימין קראו לממשלת אחדות רחבה</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>הסבלנות לבנט אוזלת: בגוש השינוי דורשים מאיזנקוט להציב אולטימטום</title>
+<link>https://www.maariv.co.il/news/politics/article-1393122</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1393122</guid>
+<pubDate>Sat, 28 Nov 2026 17:04:44 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/politics/article-1393122">מעריב</source>
+<description>ראש הממשלה הודיע כי יסכים לכהן שני ברוטציה עם איזנקוט, אך בגוש השינוי חוששים שהמהלך נועד לבלום את המגעים עם החרדים. הלחץ על איזנקוט גובר, ובנט עשוי להפוך לגורם המכריע</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>השנה הקרובה תיפתח ללא תקציב. מה המשמעות, ומי יופקד על ניהול הכספים?</title>
+<link>https://www.globes.co.il/news/article.aspx?did=1001565169#utm_source=RSS</link>
+<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565169#utm_source=RSS</guid>
+<pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+<source url="https://www.globes.co.il/news/article.aspx?did=1001565169#utm_source=RSS">גלובס</source>
+<description>עם ממשלה או בלעדיה, חוק התקציב לא יבשיל עד סוף השנה, והניהול הכספי יועבר לחשבת הכללית וצוותיה • איך פועל המנגנון שמקצה את הכספים במקרה כזה, וכמה זה מקטין את הוצאות הממשלה? • המשרוקית של גלובס מסבירה</description>
 <category>גלובס</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>עימות סוער לפני הבחירות שיכריעו את גורל רה&quot;מ האנטי-ישראלי: &quot;מה את חייבת לחמאס?&quot;</title>
-<link>https://www.ynet.co.il/news/article/hjvcm1pyqg</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/hjvcm1pyqg</guid>
-<pubDate>Fri, 27 Nov 2026 15:00:17 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/hjvcm1pyqg">Ynet</source>
-<description>בעימות טלוויזיוני בין המועמדים המובילים בבחירות בספרד שייערכו בראשון, מנהיגת השמאל הרדיקלי התייחסה לשבחים שהרעיף השר שיקלי על יו&quot;ר מפלגת ווקס מהימין העמוק: &quot;מה אתה חייב לנתניהו?&quot;. הוא תקף בחזרה: &quot;תומכת במהגרים ששונאים נשים והומואים&quot;. רה&quot;מ סנצ&#x27;ס לעג לאנגלית של המועמד המוביל להחליפ</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>בנט לא פוסל ממשלת מיעוט - וזה המסר של מנהיג הציבור הליטאי</title>
-<link>https://www.ynet.co.il/news/article/bykm11gp17l</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/bykm11gp17l</guid>
-<pubDate>Fri, 27 Nov 2026 14:55:56 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/bykm11gp17l">Ynet</source>
-<description>יו&quot;ר ביחד אמנם הדגיש שוב כי הוא &quot;מעדיף מאוד&quot; ממשלת אחדות, אבל כתב כי &quot;אם זה לא יתאפשר, נתקדם בחלופה פחות טובה&quot;. הרב לנדו נפגש עם ח&quot;כ מיהדות התורה, רמז לממשלה עם ערבים ושמע ממנו: &quot;השבוע הזה - גורלי&quot;</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>נפתלי בנט מאשר: אם נתניהו לא יסכים לתנאי שלי - נתקדם לחלופה פחות טובה</title>
-<link>https://www.maariv.co.il/news/politics/article-1392888</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1392888</guid>
-<pubDate>Fri, 27 Nov 2026 14:38:33 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/politics/article-1392888">מעריב</source>
-<description>על רקע המגעים הקואליציוניים וההמתנה להכרעת הרבנים ביהדות התורה, בנט הבהיר כי הוא מעדיף ממשלת אחדות ציונית בראשות איזנקוט והדגיש כי כל מתווה גיוס ייבחן בהתאם למחויבות לציבור המשרתים</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>מעל עדן פינס: הניצחון הגדול של רותם סלע</title>
-<link>https://www.walla.co.il/celebs/only-fan/383963374</link>
-<guid isPermaLink="true">https://www.walla.co.il/celebs/only-fan/383963374</guid>
-<pubDate>Fri, 27 Nov 2026 14:30:00 +0000</pubDate>
-<source url="https://www.walla.co.il/celebs/only-fan/383963374">וואלה</source>
-<description>השבוע בפודקאסט המופרע במדינה, שמנו לב שיופי עלול לבוא על חשבון הומור, אלא אם קוראים לך רותם סלע. אז האם השילוב עם אסי מחמיא לה, או שצריך יותר פרקים של ריאיון מיוחד כדי להאיר את הנקודות שנעלמות לידו?</description>
-<category>וואלה</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>גדי איזנקוט הזהיר: &quot;אל תטעו בי&quot;; הליכוד משיב: &quot;על מי אתה חושב שאתה יכול לעבוד?&quot;</title>
-<link>https://www.maariv.co.il/news/politics/article-1392878</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1392878</guid>
-<pubDate>Fri, 27 Nov 2026 14:14:33 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/politics/article-1392878">מעריב</source>
-<description>איזנקוט מאשים את הליכוד במריחת זמן, חושף את הפשרות שהציע ומצהיר כי יקים ממשלה בתוך שמונה ימים. בליכוד טוענים כי כבר סיכם על הקמת ממשלה אחרת ותוקפים בחריפות את התנהלותו במשא ומתן</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>לחץ על נתניהו להציע להיות שני ברוטציה, איזנקוט במתקפה על הליכוד: &quot;מורחים זמן&quot;</title>
-<link>https://www.ynet.co.il/news/article/hk9eewvjmx</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/hk9eewvjmx</guid>
-<pubDate>Fri, 27 Nov 2026 13:22:15 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/hk9eewvjmx">Ynet</source>
-<description>&quot;רוטציה? רק קצה הקרחון של סרבנות עיקשת&quot;: יו&quot;ר ישר תוקף בפוסט ארוך את הליכוד, טוען כי נציגי נתניהו &quot;מתבצרים בעמדותיהם&quot;, קובע כי הדד-ליין מבחינתו הוא עוד 8 ימים - אבל משאיר פתח לאחדות ואומר כי ידו &quot;עדיין מושטת&quot;. נתניהו שוקל להציע להיות שני ברוטציה, לפיד: &quot;לא נקנה ספינים והצעות מזוי</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>המקרה השלישי מאז מות הצעירה: כלב נגוע בכלבת נלכד בעיר מע&#x27;אר</title>
-<link>https://www.maariv.co.il/news/health/article-1392859</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/health/article-1392859</guid>
-<pubDate>Fri, 27 Nov 2026 13:06:21 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/health/article-1392859">מעריב</source>
-<description>רצף אירועים של גילויי כלבת בצפון ובמרכז הארץ, עם 122 מקרי כלבת בישראל מאז תחילת השנה. ביקורת ציבורית נשמעה על אוזלת היד של משרדי הממשלה בטיפול - שמותיר את הרשויות המקומיות להתמודד לבדן מול התופעה</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>בן גביר תבע את אולמרט במאות אלפי שקלים - וזה מה שקבע השופט</title>
-<link>https://www.walla.co.il/news/politics/383963409</link>
-<guid isPermaLink="true">https://www.walla.co.il/news/politics/383963409</guid>
-<pubDate>Fri, 27 Nov 2026 13:06:00 +0000</pubDate>
-<source url="https://www.walla.co.il/news/politics/383963409">וואלה</source>
-<description>כמעט שלוש שנים לאחר הגשת תביעת לשון הרע, סכום התביעה יופחת ביותר ממחצית. בית המשפט הורה למחוק פרטים מעברו הפלילי של אולמרט מכותרת כתב התביעה</description>
-<category>וואלה</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>גם לאולמרט חגגו זיכוי, והוא סיים בכלא</title>
-<link>https://www.walla.co.il/news/opinions/383963350</link>
-<guid isPermaLink="true">https://www.walla.co.il/news/opinions/383963350</guid>
-<pubDate>Fri, 27 Nov 2026 12:40:00 +0000</pubDate>
-<source url="https://www.walla.co.il/news/opinions/383963350">וואלה</source>
-<description>השופטים טעו אבל מעליהם יש עוד בית משפט שכבר הרשיע רה&quot;מ בישראל. וגם: נתניהו שוב מזלזל באומץ של איזנקוט. כדאי להזכיר לו את סיפור הדחתו מגולני</description>
-<category>וואלה</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>מחיר הדלק יירד דרמטית בתחילת השבוע הבא, האם סמוטריץ&#x27; יחזיר את המס?</title>
-<link>https://www.globes.co.il/news/article.aspx?did=1001565322#utm_source=RSS</link>
-<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565322#utm_source=RSS</guid>
-<pubDate>Fri, 27 Nov 2026 12:28:00 +0000</pubDate>
-<source url="https://www.globes.co.il/news/article.aspx?did=1001565322#utm_source=RSS">גלובס</source>
-<description>לפי חישוב גלובס, בלילה שבין שני ושלישי מחיר הדלק צפוי לרדת מ-7.85 ל-7.1 שקל לליטר, על רקע הירידה במחירי הנפט בעולם • בסוף החודש יפוג הצו עליו חתם שר האוצר סמוטריץ&#x27; לסבסוד מס הבלו על הדלק, והוא יצטרך להחליט האם להאריך אותו עוד</description>
+<title>ספרד בנתה מיליוני דירות שישבו ריקות - עכשיו היא הולכת לבחירות בגלל מחסור בבתים</title>
+<link>https://www.globes.co.il/news/article.aspx?did=1001565178#utm_source=RSS</link>
+<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565178#utm_source=RSS</guid>
+<pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+<source url="https://www.globes.co.il/news/article.aspx?did=1001565178#utm_source=RSS">גלובס</source>
+<description>מחר יצאו אזרחי ספרד להצביע בבחירות, שהוקדמו בגלל משבר אחד מהותי: הדיור • בשנת 2021 נספרו במדינה 3.8 מיליון דירות ריקות - יותר מכל הדירות שיש היום בישראל • אז איך זה שעכשיו יש שם מצוקה? • טור אורח</description>
 <category>גלובס</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>הבורסה ננעלה בעליות חדות; ת&quot;א 35 הוסיף כ-4% בראלי של יומיים</title>
-<link>https://www.globes.co.il/news/article.aspx?did=1001565247#utm_source=RSS</link>
-<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565247#utm_source=RSS</guid>
-<pubDate>Fri, 27 Nov 2026 11:53:00 +0000</pubDate>
-<source url="https://www.globes.co.il/news/article.aspx?did=1001565247#utm_source=RSS">גלובס</source>
-<description>מדד ת&quot;א 35 קפץ בכ-1.5%, ת&quot;א 90 הוסיף 2.5% • המסחר התנהל על רקע הסנטימנט החיובי בשווקים בעולם וההתקדמות לעבר הרכבת ממשלה בישראל • מניות הטכנולוגיה קפצו על רקע זינוק של קרוב ל-3% בחוזים על הנאסד&quot;ק • עליות חדות נרשמו הבוקר גם באסיה • שער הדולר-שקל שבר מתחת לרף ה-3.3 שקלים • וגם: בנק</description>
-<category>גלובס</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>אחרי אמירת השופטים: להביט נכוחה במציאות</title>
-<link>https://www.ynet.co.il/news/article/yokra14971905</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/yokra14971905</guid>
-<pubDate>Fri, 27 Nov 2026 11:48:38 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/yokra14971905">Ynet</source>
-<description>גם אם היועצת ואנשי הפרקליטות עודם סבורים שהתיקים מוצדקים, לא ניתן להמשיך ולהתעלם מהאמירות הברורות של השופטים, ולהלום עם הראש בקיר בתקווה שיישבר | רז נזרי, המשנה ליועמ&quot;ש לשעבר שהיווה דעת יחיד בדיונים על תיקי נתניהו, בטור מיוחד ל&quot;ידיעות אחרונות&quot; על הדרמה במשפט ראש הממשלה</description>
+<title>בנט מציב עקרונות לממשלת אחדות: &quot;כבדהו וחשדהו, ושוב חשדהו&quot; | התגובות להודעת נתניהו</title>
+<link>https://www.ynet.co.il/news/article/s1rc1kojml</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/s1rc1kojml</guid>
+<pubDate>Sat, 28 Nov 2026 16:24:56 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/s1rc1kojml">Ynet</source>
+<description>בניגוד לחבריו לגוש, שמיהרו לקבוע כי הצעתו של נתניהו לאחדות היא תרגיל, יו&quot;ר ביחד בירך על ההודעה וקרא ש&quot;לא למרוח זמן&quot; במו&quot;מ. לפיד יוצא לראשונה פומבית נגד הקו שמוביל בנט: &quot;נתניהו רימה כל שותף&quot;, גולן: &quot;די לטריקים והשטיקים&quot;. סמוטריץ&#x27; הבטיח להיות &quot;ערב לסיכומים&quot;. הציר המקורב לנתניהו ביה</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>צה&quot;ל מאשר תקיפת יעד בכיר בעזה: הפלסטינים מדווחים כי מדובר בבנו של מנהיג חמאס</title>
-<link>https://www.maariv.co.il/news/military/article-1392846</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/military/article-1392846</guid>
-<pubDate>Fri, 27 Nov 2026 11:45:51 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/military/article-1392846">מעריב</source>
-<description>צה&quot;ל אישר כי תקף הלילה יעד בכיר בחמאס, שלפי דיווחים פלסטיניים הוא בנו של ח&#x27;ליל אל-חיה, שגורלו אינו ידוע. במקביל, צה&quot;ל ושב&quot;כ הודיעו על חיסול שישה מחבלים השבוע, בהם שלושה שהשתתפו בטבח 7 באוקטובר</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>יעקב אשר בלם את מינוי סמוטריץ&#x27;: חיים כץ משך את התפטרותו מתיק השיכון</title>
-<link>https://www.maariv.co.il/news/politics/article-1392832</link>
-<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1392832</guid>
-<pubDate>Fri, 27 Nov 2026 11:14:54 +0000</pubDate>
-<source url="https://www.maariv.co.il/news/politics/article-1392832">מעריב</source>
-<description>לבקשת נתניהו, חיים כץ משך את התפטרותו מתיק השיכון לאחר התנגדות יו&quot;ר יהדות התורה יעקב אשר למינוי סמוטריץ&#x27;. המהלך מגיע בצל המגעים בין הסיעה לגוש השינוי</description>
-<category>מעריב</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>מתן כהנא: נתניהו מנסה להוביל לבחירות כשהוא רה&quot;מ, לא נוכל לאפשר את זה</title>
-<link>https://www.ynet.co.il/news/article/r1xejaujml</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/r1xejaujml</guid>
-<pubDate>Fri, 27 Nov 2026 09:27:29 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/r1xejaujml">Ynet</source>
-<description>יו&quot;ר הכנסת החדש התייחס לראשונה למאמצים להרכבת הממשלה והבהיר כי הוא פועל להקמת ממשלת אחדות רחבה, בראשות יו&quot;ר מפלגתו איזנקוט. &quot;אין דבר שאני רוצה יותר מממשלת אחדות, אך לא בכל מחיר&quot;, כתב. &quot;לצערי אני מתרשם כי נתניהו מנסה להוביל אותנו לבחירות כשהוא ר&quot;מ המעבר, הלוואי שיבין את גודל השעה&quot;</description>
+<title>נתניהו: אסכים לרוטציה שבה גדי איזנקוט יכהן ראשון כראש ממשלה</title>
+<link>https://www.ynet.co.il/news/article/s1s86udj7e</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/s1s86udj7e</guid>
+<pubDate>Sat, 28 Nov 2026 16:14:16 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/s1s86udj7e">Ynet</source>
+<description>רה&quot;מ מצהיר לראשונה שיהיה מוכן לוותר על כיסאו, לפחות זמנית. &quot;אכהן בתחילת הקדנציה כראש ממשלה חליפי&quot;, הציע - וקרא לנהל &quot;מו&quot;מ מואץ&quot;, בלי לציין מסגרת זמנים לרוטציה: &quot;אחדות - צו השעה&quot;, אמר ושוב תקף &quot;תומכי טרור&quot;. לפיד: &quot;תרגיל עוקץ שקוף&quot;, בנט אמר ש&quot;נתניהו קיבל החלטה נכונה&quot; אבל הזהיר מ&quot;מר</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>האפשרות ששוקלים בגוש השינוי: &quot;האצבע היהודית&quot; מרע&quot;מ - שתעמוד ב&quot;תנאים&quot; של ליברמן</title>
-<link>https://www.ynet.co.il/news/article/sjawen8yxg</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/sjawen8yxg</guid>
-<pubDate>Fri, 27 Nov 2026 09:14:12 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/sjawen8yxg">Ynet</source>
-<description>ליברמן דרש &quot;רוב יהודי ברור&quot; בממשלה, ובגוש איזנקוט בוחנים את האפשרות שיואב סגלוביץ&#x27;, מספר 2 במפלגת רע&quot;מ, יתמוך בהקמתה מבלי לעזוב את מפלגתו - שתימנע מהצבעה. התפקיד שמיועד לו: פרויקטור לטיפול בפשיעה במגזר הערבי תחת כובע של שר, או תחת יאיר גולן במשרד לביטחון פנים</description>
+<title>נעצרו 9 חשודים בתקיפת עובדי החשמל, חיילים בחופשה חשודים בירי בפלסטיני</title>
+<link>https://www.ynet.co.il/news/article/bkvxvudkme</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/bkvxvudkme</guid>
+<pubDate>Sat, 28 Nov 2026 16:02:23 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/bkvxvudkme">Ynet</source>
+<description>שעות לאחר האירוע שבו תקפו פורעים יהודים פועלים ערבים ופלסטינים במהלך עבודות לתיקון עמוד חשמל בכפר אל מורייר בבנימין - הודיעו צה&quot;ל והמשטרה על מעצר חשודים בתקיפה, בהם חייל. גם הג&#x27;יפ ששימש על פי החשד בתקיפה נתפס. באירוע אחר, שני חיילים בחופשה ובן משפחתם עוכבו בחשד לירי בפלסטיני. איז</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>איראן נחנקת מהמצור הכלכלי, מחיר הלחם נוסק. טראמפ: אם נתקוף, זה יהיה היעד</title>
-<link>https://www.ynet.co.il/news/article/s1kw65ijml</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/s1kw65ijml</guid>
-<pubDate>Fri, 27 Nov 2026 08:17:34 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/s1kw65ijml">Ynet</source>
-<description>&quot;אין לנו כסף&quot;, הודה הנשיא פזשכיאן בשידור בטלוויזיה, בזמן שהריאל האיראני צונח לשפל חסר תקדים. המשטר מקצץ סבסוד לדלק וקמח, הפסקות חשמל יזומות כל יום. אוסטרליה הטילה סנקציות על איראנים שהובילו הצתת בית כנסת ומסעדה כשרה במדינה, נשיא ארה&quot;ב: &quot;אם תהיה תקיפה, היא תהיה בהר המכוש&quot;</description>
-<category>Ynet</category>
-<category>ממשלה</category>
-<category>בחירות</category>
-</item>
-<item>
-<title>מנסור עבאס צפוי להכריז: חמאס הוא ארגון טרור | זה המהלך ששוקלים בגוש השינוי</title>
+<title>מנסור עבאס צפוי להכריז: חמאס הוא ארגון טרור | המתווה המתגבש מול רע&quot;מ וסגלוביץ&#x27;</title>
 <link>https://www.ynet.co.il/news/article/sjdphj8k7g</link>
 <guid isPermaLink="true">https://www.ynet.co.il/news/article/sjdphj8k7g</guid>
-<pubDate>Fri, 27 Nov 2026 07:21:56 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 15:57:58 +0000</pubDate>
 <source url="https://www.ynet.co.il/news/article/sjdphj8k7g">Ynet</source>
-<description>על רקע המגעים לצירוף רע&quot;מ לממשלה: מנסור עבאס צפוי להכריז במוצאי שבת או ביום ראשון על חמאס כארגון טרור, כפי שנחשף ב-ynet. ההצהרה צפויה לאחר שבעבר ביקש להשאיר לעצמו מרחב תמרון כדי &quot;לבנות גשר&quot; ובצל המחלוקת בגוש השינוי סביב שילוב מפלגתו בקואליציה - שם שוקלים: לצרף רק את סגלוביץ&#x27;</description>
+<description>עבאס צפוי להכריז ביממה הקרובה על חמאס כארגון טרור, כפי שנחשף ב-ynet. ההצהרה צפויה לאחר שבעבר ביקש להשאיר לעצמו מרחב תמרון כדי &quot;לבנות גשר&quot;. בצל המחלוקת סביב שילוב מפלגתו בקואליציה, בגוש איזנקוט שוקלים: לצרף רק את סגלוביץ&#x27;, שיתמוך בהקמת הממשלה מבלי לעזוב את מפלגתו</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>קוסטה ריקה סירבה להכניס את שליחת האו&quot;ם האנטי-ישראלית: &quot;קשרים לטרור&quot;</title>
-<link>https://www.ynet.co.il/news/article/h1omu58kxe</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/h1omu58kxe</guid>
-<pubDate>Fri, 27 Nov 2026 06:27:45 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/h1omu58kxe">Ynet</source>
-<description>פרנצ&#x27;סקה אלבנזה, שבעבר השוותה את ישראל לנאצים, הגיעה לסן חוסה כדי לקבל תואר דוקטור לשם כבוד. בעקבות התראה בינלאומית לגביה, רשויות ההגירה מנעו את כניסתה. היא הגיבה: &quot;זו חרפה&quot;. שגריר ישראל באו&quot;ם: &quot;מי שמנצלים את המנדט שלהם להפצת תעמולה נתעבת חייבים לתת את הדין&quot;</description>
+<title>&quot;אם זה נגד טראמפ או ישראל זה בסדר&quot;: העדות החריפה מתוך אמנסטי</title>
+<link>https://www.maariv.co.il/news/world/article-1393086</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/world/article-1393086</guid>
+<pubDate>Sat, 28 Nov 2026 15:39:17 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/world/article-1393086">מעריב</source>
+<description>רכזת תחום איראן לשעבר באמנסטי טוענת כי הארגון איפשר ביטויי אהדה לחמינאי ודחק הצידה ביקורת על המשטר בטהראן לטובת הסוגיה הפלסטינית. היא מספרת על ההתנגדות שחוותה ועל הסיבה להתפטרותה</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>ההצעה החדשה של נתניהו: חילופי ראשות ממשלה - רק עוד 4-3 חודשים</title>
+<link>https://www.maariv.co.il/news/politics/article-1393084</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/politics/article-1393084</guid>
+<pubDate>Sat, 28 Nov 2026 15:33:35 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/politics/article-1393084">מעריב</source>
+<description>נתניהו כתב ברשת ה-X כי הוא מוכן להיות שני ברוטציה, בעקבות המצב עם איראן: &quot;נוכח עוצמת הסכנה הקיומית&quot;. אולם, נזכיר כי כספית כתב שנתניהו צפוי לבקש שהרוטציה תתקיים רק בעוד 4 חודשים</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>אור ירוק לנאוויטס: בית הדין הבינלאומי סירב להקפיא את הקידוחים בפוקלנד</title>
+<link>https://www.globes.co.il/news/article.aspx?did=1001565326#utm_source=RSS</link>
+<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565326#utm_source=RSS</guid>
+<pubDate>Sat, 28 Nov 2026 15:20:00 +0000</pubDate>
+<source url="https://www.globes.co.il/news/article.aspx?did=1001565326#utm_source=RSS">גלובס</source>
+<description>השופטים בבית הדין הבינלאומי לדיני הים קבעו שאין להם סמכות לדון בסכסוך הריבונות בין בריטניה לארגנטינה, ופרויקט הדגל של נאוויטס באיי פוקלנד ימשיך • ממשלת ארגנטינה: &quot;זו לא המילה האחרונה&quot;</description>
+<category>גלובס</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>בנט מציב תנאי, עבאס דורש תמורה - ובאזור חוששים ממלחמה | סיכום חדשות השבת</title>
+<link>https://www.maariv.co.il/news/israel/article-1393060</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/israel/article-1393060</guid>
+<pubDate>Sat, 28 Nov 2026 15:15:41 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/israel/article-1393060">מעריב</source>
+<description>המתיחות סביב הקמת ממשלת איזנקוט נמשכת, בנט מבהיר את תנאיו ומנסור עבאס מציב דרישות. במקביל, בעולם הערבי חוששים מתקיפה ישראלית ובכיר אמריקני לשעבר מזהיר ממלחמה כוללת. סיכום חדשות השבת</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>פלסטיני נפצע קשה מאש חיה - במערכת הביטחון מאשימים את ממשלת נתניהו בהסלמה</title>
+<link>https://www.maariv.co.il/news/military/article-1393080</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/military/article-1393080</guid>
+<pubDate>Sat, 28 Nov 2026 14:58:51 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/military/article-1393080">מעריב</source>
+<description>ירי לעבר פלסטינים, הצתות, הרס בתים ותקיפת עובדי חשמל: גל האלימות באיו&quot;ש מסלים, ובמערכת הביטחון מצביעים על אזור שבו המדינה איבדה שליטה ומסבירים מדוע פעולות האכיפה אינן מצליחות לבלום את הפורעים</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>גירעון של מיליארדים, העלאות של מאות אלפים: הסערה בלשכת ממדאני</title>
+<link>https://www.maariv.co.il/news/world/article-1393072</link>
+<guid isPermaLink="true">https://www.maariv.co.il/news/world/article-1393072</guid>
+<pubDate>Sat, 28 Nov 2026 14:28:31 +0000</pubDate>
+<source url="https://www.maariv.co.il/news/world/article-1393072">מעריב</source>
+<description>לפי ה&quot;ניו יורק פוסט&quot;, ראש עיריית ניו יורק העניק מאז תחילת השנה לעובדי לשכתו העלאות שכר בסכום מצטבר של 850 אלף דולר, בצל גירעון תקציבי של 5.4 מיליארד דולר וביקורת על התנהלותו</description>
+<category>מעריב</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>20 הרוגים במיאנמר בתקיפה אווירית, בזמן חתונה: &quot;הייתי בהלם. לא ידענו למי לעזור קודם&quot;</title>
+<link>https://www.ynet.co.il/news/article/ryws8iok7x</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/ryws8iok7x</guid>
+<pubDate>Sat, 28 Nov 2026 13:55:47 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/ryws8iok7x">Ynet</source>
+<description>עדים סיפרו לסוכנות הידיעות AFP כי צבא מיאנמר תקף בית שבו התקיימה חתונה במזרח המדינה, הרג לפחות 20 איש ופצע עשרות. אחד העדים סיפר: &quot;פצועה אחת אמרה לי לחלץ את הילדים קודם. רוב הנפגעים הם נשים וילדים. כמה עדיין נעדרים, כולל האחיינית שלי&quot;</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>אזרח שמע את הירי, והתקשר למשטרה: צעירה נרצחה ביריות בבאר שבע</title>
-<link>https://www.ynet.co.il/news/article/h1i1mqu17x</link>
-<guid isPermaLink="true">https://www.ynet.co.il/news/article/h1i1mqu17x</guid>
-<pubDate>Fri, 27 Nov 2026 05:22:10 +0000</pubDate>
-<source url="https://www.ynet.co.il/news/article/h1i1mqu17x">Ynet</source>
-<description>פאטמה אבו חולתם מרמלה נורתה ברחוב בבאר שבע ופונתה לבית החולים במצב קשה, שם נקבע מותה. המשטרה פתחה בחקירה, לפי החשד הרקע פלילי. &quot;שכבה על הרצפה לאחר שנפצעה, הייתה מעורפלת הכרה&quot;, סיפר צוות מד&quot;א שפינה אותה</description>
+<title>&quot;זו פצצה מתקתקת&quot;: המצוק קרס בחוף בהרצליה</title>
+<link>https://www.ynet.co.il/news/article/by5hymd17e</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/by5hymd17e</guid>
+<pubDate>Sat, 28 Nov 2026 09:14:25 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/by5hymd17e">Ynet</source>
+<description>&quot;אי אפשר להמשיך לסמוך על הנס&quot;, אומר ראש העיר הרצליה, אחרי שקטע מצוק נוסף קרס - הפעם בשטח שמורת אפולוניה</description>
 <category>Ynet</category>
 <category>ממשלה</category>
 <category>בחירות</category>
 </item>
 <item>
-<title>זה רכב משתלם. למי שמוכן להתפשר על תא מטען קטן</title>
-<link>https://www.globes.co.il/news/article.aspx?did=1001565196#utm_source=RSS</link>
-<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565196#utm_source=RSS</guid>
-<pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
-<source url="https://www.globes.co.il/news/article.aspx?did=1001565196#utm_source=RSS">גלובס</source>
-<description>הדגם החדש של &quot;בת החסות&quot; הסינית של סטלנטיס, ליפמוטור B10 פלאג־אין, מגיע לישראל בתמחור אגרסיבי, עם מערכת הנעה מצוינת ותא נוסעים מרווח ומאובזר • אבל העיצוב נחבא אל הכלים, תא המטען קטן והממשק הדיגיטלי מצריך סבלנות</description>
+<title>על גבי בלונים: סוכלה הברחת ענק בגבול המערבי</title>
+<link>https://www.ynet.co.il/news/article/skfrtzuk7e</link>
+<guid isPermaLink="true">https://www.ynet.co.il/news/article/skfrtzuk7e</guid>
+<pubDate>Sat, 28 Nov 2026 09:10:49 +0000</pubDate>
+<source url="https://www.ynet.co.il/news/article/skfrtzuk7e">Ynet</source>
+<description>ניסיון ההברחה, שתואר ע&quot;י כוחות הביטחון כמשמעותי, כלל 15 רובי קלצ&#x27;ניקוב, טלפונים - ויותר מ-100 ק&quot;ג סמים</description>
+<category>Ynet</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>עם כסף, חלומות יזמיים וקריצה לעולם: העולים החדשים שמתעקשים להתנהל אחרת</title>
+<link>https://www.globes.co.il/news/article.aspx?did=1001564812#utm_source=RSS</link>
+<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001564812#utm_source=RSS</guid>
+<pubDate>Sat, 28 Nov 2026 08:30:00 +0000</pubDate>
+<source url="https://www.globes.co.il/news/article.aspx?did=1001564812#utm_source=RSS">גלובס</source>
+<description>בצל המלחמה, עזבו 150 אלף איש חיים מבוססים ברוסיה והגיעו לישראל • עם זהות גלובלית, העדפה לאנגלית והון שאפשר להם להקים עסקים, הם ניסו לבנות כאן חיים אחרים וזכו לכינוי &quot;עליית הדלעת&quot; • ארבע שנים אחרי, חלק מהעסקים נסגרים, קשיי ההשתלבות גוברים ועדיין רבים נחושים להישאר</description>
+<category>גלובס</category>
+<category>ממשלה</category>
+<category>בחירות</category>
+</item>
+<item>
+<title>״אל תגיעו לשדה״: שתי חברות תעופה השעו את טיסותיהן בתוך שבוע</title>
+<link>https://www.globes.co.il/news/article.aspx?did=1001565324#utm_source=RSS</link>
+<guid isPermaLink="true">https://www.globes.co.il/news/article.aspx?did=1001565324#utm_source=RSS</guid>
+<pubDate>Sat, 28 Nov 2026 06:09:00 +0000</pubDate>
+<source url="https://www.globes.co.il/news/article.aspx?did=1001565324#utm_source=RSS">גלובס</source>
+<description>בתוך שלושה ימים נורס אטלנטיק הנורווגית עצרה את כל טיסותיה, חברות הליסינג דרשו בחזרה את כל 12 המטוסים, והחברה־הבת בנורווגיה הגישה בקשה לפשיטת רגל • זו לא חברת התעופה היחידה שנקלעה לקשיים לאחרונה ויש גם קשר ישראלי</description>
 <category>גלובס</category>
 <category>ממשלה</category>
 <category>בחירות</category>
