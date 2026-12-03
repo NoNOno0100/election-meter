@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:45:02",
+  "generated": "2026-12-03T17:59:30",
   "n_sims": 20000,
   "parties": [
     {
@@ -191,6 +191,14 @@
     }
   ],
   "blocs": {
+    "arab": {
+      "expected_seats": 1.2,
+      "interval_80": [
+        0,
+        5
+      ],
+      "p_61": 0.0
+    },
     "other": {
       "expected_seats": 88.9,
       "interval_80": [
@@ -212,14 +220,6 @@
       "interval_80": [
         7,
         25
-      ],
-      "p_61": 0.0
-    },
-    "arab": {
-      "expected_seats": 1.2,
-      "interval_80": [
-        0,
-        5
       ],
       "p_61": 0.0
     }
