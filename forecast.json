@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T01:45:38",
+  "generated": "2026-12-10T06:11:07",
   "n_sims": 20000,
   "parties": [
     {
@@ -191,14 +191,6 @@
     }
   ],
   "blocs": {
-    "coalition": {
-      "expected_seats": 15.3,
-      "interval_80": [
-        7,
-        25
-      ],
-      "p_61": 0.0
-    },
     "opposition": {
       "expected_seats": 14.6,
       "interval_80": [
@@ -207,11 +199,11 @@
       ],
       "p_61": 0.0
     },
-    "arab": {
-      "expected_seats": 1.2,
+    "coalition": {
+      "expected_seats": 15.3,
       "interval_80": [
-        0,
-        5
+        7,
+        25
       ],
       "p_61": 0.0
     },
@@ -222,6 +214,14 @@
         100
       ],
       "p_61": 1.0
+    },
+    "arab": {
+      "expected_seats": 1.2,
+      "interval_80": [
+        0,
+        5
+      ],
+      "p_61": 0.0
     }
   }
 }
